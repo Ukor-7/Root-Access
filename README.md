@@ -1,4 +1,45 @@
-# ⚔️ ROOT ACCESS
+
+
+
+<!-- =============================== -->
+<!--          ROOT ACCESS             -->
+<!-- =============================== -->
+
+<!-- BANNER -->
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/916598f0-fe07-4765-86fd-09e44322435c"
+    alt="ROOT ACCESS Banner"
+    width="100%"
+    height="240px"
+  />
+</p>
+
+<br/>
+
+<!-- PROFILE -->
+<h1 align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd"
+    alt="ROOT ACCESS Logo"
+    width="90"
+    align="center"
+  />
+  ⚔️ ROOT ACCESS
+</h1>
+
+<p align="center">
+  <strong>CYBERSECURITY · RESEARCH · DEVELOPMENT</strong>
+</p>
+
+<p align="center">
+  <sub> Aprender es lo importante.</sub>
+</p>
+
+<br/>
+
+<hr/>
+
 
 ### Forjados por el conocimiento. Unidos por la disciplina. Imparables ante el desafío.
 
