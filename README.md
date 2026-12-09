@@ -1,6 +1,10 @@
 
-<!-- ROOT ACCESS - HEADER -->
 
+<!-- =============================== -->
+<!--          ROOT ACCESS             -->
+<!-- =============================== -->
+
+<!-- BANNER -->
 <p align="center">
   <img
     src="https://github.com/user-attachments/assets/916598f0-fe07-4765-86fd-09e44322435c"
@@ -11,26 +15,27 @@
 
 <br/>
 
-<table align="center" border="0">
-  <tr>
-    <td align="center" valign="middle" width="110">
-      <img
-        src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd"
-        alt="ROOT ACCESS Logo"
-        width="85"
-        height="85"
-      />
-    </td>
-    <td align="left" valign="middle">
-      <h1>⚔️ ROOT ACCESS</h1>
-      <p>
-        <b>CYBERSECURITY · RESEARCH · DEVELOPMENT</b>
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- PROFILE -->
+<h1 align="center">
+  <img
+    src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd"
+    alt="ROOT ACCESS Logo"
+    width="90"
+    align="center"
+  />
+  ⚔️ ROOT ACCESS
+</h1>
+
+<p align="center">
+  <strong>CYBERSECURITY · RESEARCH · DEVELOPMENT</strong>
+</p>
+
+<p align="center">
+  <sub>Exploring vulnerabilities. Building secure solutions.</sub>
+</p>
 
 <br/>
+
 <hr/>
 
 
