@@ -1,4 +1,7 @@
-# ⚔️ ROOT ACCESS
+<img width="735" height="414" alt="⛃̷۪۪۪࡛ۨ𓈒𓈒𓈒    𝗦ۚO̶𝗟E̷̸࠘𝗗۫۫۫࣪𐌀̸̤𝗗    ㍣ۣ۪۪㌴ ꯭ ꯭ ꯭ ̜ ۫۫      𝗦̸̷ُ𝕆۪۪۪࡛𝗙̷⅃࡙Y̷̸𝗞I̸۫۫۫࣪͠Lۗ𝗟" src="https://github.com/user-attachments/assets/061b5dc8-c6fa-4866-8d72-e9e6a14dd3c7" />![Uploading ⛃̷۪۪۪࡛ۨ𓈒𓈒𓈒    𝗦ۚO̶𝗟E̷̸࠘𝗗۫۫۫࣪𐌀̸̤𝗗    ㍣ۣ۪۪㌴ ꯭ ꯭ ꯭ ̜ ۫۫      𝗦̸̷ُ𝕆۪۪۪࡛𝗙̷⅃࡙Y̷̸𝗞I̸۫۫۫࣪͠Lۗ𝗟.jpg…]()
+
+# ⚔️ ROOT ACCESS<img width="564" height="1002" alt="0d2b1ac522d12e2fdd274f157cfeb80b" src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd" />
+
 
 ### Forjados por el conocimiento. Unidos por la disciplina. Imparables ante el desafío.
 
