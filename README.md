@@ -11,6 +11,7 @@
     src="https://github.com/user-attachments/assets/916598f0-fe07-4765-86fd-09e44322435c"
     alt="ROOT ACCESS Banner"
     width="100%"
+    height="240px"
   />
 </p>
 
