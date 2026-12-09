@@ -1,12 +1,27 @@
+# Python
 .venv/
 venv/
-.env
-.env.*
-!.env.example
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
 .vscode/
+.idea/
+
+# Database
 *.db
 *.sqlite3
+
+# Node.js
+node_modules/
+dist/
+
+# System
 .DS_Store
+Thumbs.db
