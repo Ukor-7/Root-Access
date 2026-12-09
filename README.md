@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <sub>Exploring vulnerabilities. Building secure solutions.</sub>
+  <sub> Aprender es lo importante.</sub>
 </p>
 
 <br/>
