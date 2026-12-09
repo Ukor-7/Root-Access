@@ -1,15 +1,37 @@
-<img width="735" height="414" alt="⛃̷۪۪۪࡛ۨ𓈒𓈒𓈒    𝗦ۚO̶𝗟E̷̸࠘𝗗۫۫۫࣪𐌀̸̤𝗗    ㍣ۣ۪۪㌴ ꯭ ꯭ ꯭ ̜ ۫۫      𝗦̸̷ُ𝕆۪۪۪࡛𝗙̷⅃࡙Y̷̸𝗞I̸۫۫۫࣪͠Lۗ𝗟" src="https://github.com/user-attachments/assets/061b5dc8-c6fa-4866-8d72-e9e6a14dd3c7" />![Uploading ⛃̷۪۪۪࡛ۨ𓈒𓈒𓈒    𝗦ۚO̶𝗟E̷̸࠘𝗗۫۫۫࣪𐌀̸̤𝗗    ㍣ۣ۪۪㌴ ꯭ ꯭ ꯭ ̜ ۫۫      𝗦̸̷ُ𝕆۪۪۪࡛𝗙̷⅃࡙Y̷̸𝗞I̸۫۫۫࣪͠Lۗ𝗟.jpg…]()
 
-<table>
+<!-- ROOT ACCESS - HEADER -->
+
+<p align="center">
+  <img
+    src="https://github.com/user-attachments/assets/916598f0-fe07-4765-86fd-09e44322435c"
+    alt="ROOT ACCESS Banner"
+    width="100%"
+  />
+</p>
+
+<br/>
+
+<table align="center" border="0">
   <tr>
-    <td>
-      <img src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd" alt="Root Access Logo" height="50" />
+    <td align="center" valign="middle" width="110">
+      <img
+        src="https://github.com/user-attachments/assets/4aef230b-bf18-434c-b8b8-a5b9a70dcddd"
+        alt="ROOT ACCESS Logo"
+        width="85"
+        height="85"
+      />
     </td>
-    <td>
+    <td align="left" valign="middle">
       <h1>⚔️ ROOT ACCESS</h1>
+      <p>
+        <b>CYBERSECURITY · RESEARCH · DEVELOPMENT</b>
+      </p>
     </td>
   </tr>
 </table>
+
+<br/>
+<hr/>
 
 
 ### Forjados por el conocimiento. Unidos por la disciplina. Imparables ante el desafío.
