@@ -26,3 +26,17 @@ def check_permission(action: str) -> PermissionLevel:
     No ejecuta herramientas ni modifica información.
     """
     return ACTION_POLICIES.get(action, PermissionLevel.DENIED)
+
+# Herramientas de calculo autorizadas para Moon Root.
+ACTION_POLICIES.update({
+    "calculate_geometry": PermissionLevel.ALLOWED,
+    "calculate_fence_materials": PermissionLevel.ALLOWED,
+    "generate_lotification": PermissionLevel.ALLOWED,
+})
+
+ACTION_POLICIES.update({
+    "calculate_geometry": PermissionLevel.ALLOWED,
+    "calculate_fence_materials": PermissionLevel.ALLOWED,
+    "generate_lotification": PermissionLevel.ALLOWED,
+    "generate_scene": PermissionLevel.ALLOWED,
+})

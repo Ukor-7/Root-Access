@@ -29,6 +29,8 @@ function TerrainViewer({
     );
 
     const maxDimension = Math.max(length, width);
+    camera.far = Math.max(10000, maxDimension * 10);
+camera.updateProjectionMatrix();
 
     camera.position.set(
       maxDimension * 0.9,
@@ -163,7 +165,10 @@ function TerrainViewer({
 
     sides.forEach(([start, end]) => {
       const distance = start.distanceTo(end);
-      const segments = Math.max(1, Math.ceil(distance / postSpacing));
+      const segments = Math.min(
+  2000,
+  Math.max(1, Math.ceil(distance / postSpacing))
+);
 
       for (let i = 0; i <= segments; i++) {
         const t = i / segments;
@@ -190,7 +195,10 @@ function TerrainViewer({
           );
         }
 
-        const verticalSegments = Math.max(1, Math.ceil(distance / 0.2));
+       const verticalSegments = Math.min(
+            5000,
+            Math.max(1, Math.ceil(distance / 0.2))
+          );
 
         for (let i = 0; i <= verticalSegments; i++) {
           const t = i / verticalSegments;
@@ -253,8 +261,15 @@ function TerrainViewer({
         const blockHeight = 0.3;
         const blockDepth = 0.25;
 
-        const blockCount = Math.ceil(distance / blockLength);
-        const rows = Math.ceil(fenceHeight / blockHeight);
+        const blockCount = Math.min(
+          200,
+          Math.max(1, Math.ceil(distance / blockLength))
+        );
+
+        const rows = Math.min(
+          10,
+          Math.max(1, Math.ceil(fenceHeight / blockHeight))
+        );
 
         const direction = new THREE.Vector3(
           end.x - start.x,
@@ -294,16 +309,31 @@ function TerrainViewer({
 
     // Los postes se mantienen para malla y madera.
     // El muro de piedra se representa con bloques.
-    if (materialType !== "stone") {
-      postPositions.forEach(({ x, z }) => {
-        const post = new THREE.Mesh(postGeometry, postMaterial);
+    if (materialType !== "stone" && postPositions.size > 0) {
+  const posts = new THREE.InstancedMesh(
+    postGeometry,
+    postMaterial,
+    postPositions.size
+  );
 
-        post.position.set(x, fenceHeight / 2, z);
-        post.castShadow = true;
+  const dummy = new THREE.Object3D();
 
-        fenceGroup.add(post);
-      });
-    }
+  let index = 0;
+
+  postPositions.forEach(({ x, z }) => {
+    dummy.position.set(x, fenceHeight / 2, z);
+    dummy.updateMatrix();
+
+    posts.setMatrixAt(index, dummy.matrix);
+
+    index++;
+  });
+
+  posts.instanceMatrix.needsUpdate = true;
+  posts.castShadow = true;
+
+  fenceGroup.add(posts);
+}
 
 
     // Ajuste de tamaño del visor.
@@ -347,8 +377,9 @@ function TerrainViewer({
       stoneMaterial.dispose();
 
       fenceGroup.traverse((object) => {
-        if (object.geometry) object.geometry.dispose();
-      });
+  if (object.isInstancedMesh) object.dispose();
+  if (object.geometry) object.geometry.dispose();
+});
 
       grid.geometry.dispose();
       grid.material.dispose();

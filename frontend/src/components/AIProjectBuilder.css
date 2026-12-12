@@ -1,0 +1,108 @@
+﻿.moon-ai {
+  background: #111827;
+  color: #f3f4f6;
+  border: 1px solid #374151;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.moon-ai-header {
+  margin-bottom: 24px;
+}
+
+.moon-ai-header span {
+  color: #94a3b8;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.moon-ai-header h2 {
+  font-size: 30px;
+  margin: 8px 0;
+  letter-spacing: 2px;
+}
+
+.moon-ai-header p {
+  color: #94a3b8;
+}
+
+.moon-ai textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  background: #0b1220;
+  color: #ffffff;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 12px 0;
+  font: inherit;
+  resize: vertical;
+}
+
+.moon-ai button {
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  cursor: pointer;
+}
+
+.moon-ai button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.moon-ai-loading {
+  margin-top: 16px;
+  color: #93c5fd;
+}
+
+.moon-ai-results {
+  margin-top: 24px;
+}
+
+.moon-agent-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.moon-agent-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.moon-agent-card summary {
+  cursor: pointer;
+  color: #93c5fd;
+}
+
+.moon-agent-analysis {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 400px;
+  overflow-y: auto;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.moon-project-summary {
+  background: #0b1220;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 20px;
+}
+
+.moon-project-summary small {
+  display: block;
+  color: #94a3b8;
+  margin: 16px 0;
+}

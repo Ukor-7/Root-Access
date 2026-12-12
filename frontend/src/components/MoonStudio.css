@@ -1,0 +1,98 @@
+/* Moon Root Studio — ventana profesional de diseño y planificación */
+.ms-backdrop{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:clamp(8px,2.2vw,28px);
+  background:radial-gradient(ellipse 70% 60% at 50% 40%,color-mix(in srgb,var(--ms-accent) 14%,transparent),transparent 70%),rgba(4,4,6,.55);
+  backdrop-filter:blur(18px) saturate(1.1);-webkit-backdrop-filter:blur(18px) saturate(1.1);
+  --ms-accent:#d5a04b;font-family:"Inter","Segoe UI",system-ui,sans-serif;color:#ece8e1;animation:ms-in .45s ease}
+.ms-backdrop[data-theme=ques]{--ms-accent:#e23b59}
+.ms-backdrop[data-theme=rocu]{--ms-accent:#b9b9b9}
+.ms-backdrop[data-theme=yuta]{--ms-accent:#d5a04b}
+.ms-backdrop[data-theme=pat]{--ms-accent:#5fe6ff}
+@keyframes ms-in{from{opacity:0;transform:scale(.985)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.ms-backdrop{animation:none}}
+
+.ms-window{width:min(1720px,100%);height:min(980px,100%);display:flex;flex-direction:column;overflow:hidden;
+  background:linear-gradient(170deg,rgba(18,16,20,.94),rgba(8,8,11,.96));border:1px solid color-mix(in srgb,var(--ms-accent) 38%,transparent);
+  border-radius:20px;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.03) inset}
+.ms-window.is-max{width:100%;height:100%;border-radius:12px}
+
+.ms-head{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 18px;border-bottom:1px solid rgba(255,255,255,.07)}
+.ms-title{display:flex;align-items:center;gap:12px;min-width:0}
+.ms-title div{display:flex;flex-direction:column;min-width:0}
+.ms-title strong{font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ms-title small{font-size:12px;color:var(--ms-accent);letter-spacing:.04em}
+.ms-dot{width:10px;height:10px;border-radius:50%;background:var(--ms-accent);box-shadow:0 0 12px var(--ms-accent);flex:none}
+.ms-badge{font-style:normal;font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:4px 9px;border-radius:999px;border:1px solid;flex:none}
+.ms-badge.is-real{color:#9fe3b0;border-color:rgba(159,227,176,.45)}
+.ms-badge.is-demo{color:#ffcf7a;border-color:rgba(255,207,122,.5)}
+.ms-head-actions{display:flex;gap:6px}
+.ms-head-actions button{width:34px;height:34px;border-radius:9px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#ece8e1;cursor:pointer;font-size:14px}
+.ms-head-actions button:hover{border-color:var(--ms-accent);color:var(--ms-accent)}
+
+.ms-banner{margin:10px 18px 0;padding:9px 12px;border-radius:10px;border:1px solid color-mix(in srgb,var(--ms-accent) 50%,transparent);background:color-mix(in srgb,var(--ms-accent) 8%,transparent);font-size:13px}
+.ms-banner.is-err{border-color:#e2735b;background:rgba(226,115,91,.1)}
+.ms-banner button{margin-left:10px}
+
+.ms-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:0}
+.ms-viewer{min-width:0;min-height:0;display:flex;flex-direction:column;padding:14px 16px;overflow:auto;background:#060609}
+.ms-viewer:fullscreen{padding:18px;background:#050507}
+.ms-viewer-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.ms-styles{display:flex;gap:6px;flex-wrap:wrap}
+.ms-styles button{display:flex;align-items:center;gap:6px;font-size:11px;padding:6px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#cfcac2;cursor:pointer}
+.ms-styles button i{width:10px;height:10px;border-radius:50%;background:var(--sw);box-shadow:0 0 8px var(--sw)}
+.ms-styles button[aria-pressed=true]{border-color:var(--sw);color:#fff}
+.ms-fs{font-size:11px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:none;color:#ece8e1;cursor:pointer}
+.ms-viewer-content{flex:1;min-height:0}
+.ms-viewer-content .moon-scene-panel{max-width:none}
+.ms-viewer-content .moon-scene-panel>h2{font-size:15px;margin:0 0 2px;color:var(--ms-accent)}
+.ms-viewer-content .moon-scene-panel>p{font-size:12px;opacity:.7;margin:0 0 10px}
+.ms-viewer-content .project-view-tabs button.active,.ms-viewer-content .moon-site-modes button.active{background:var(--ms-accent);border-color:var(--ms-accent);color:#111}
+.ms-empty{padding:30px;text-align:center;opacity:.85}
+
+.ms-side{display:flex;flex-direction:column;min-height:0;border-left:1px solid rgba(255,255,255,.07);background:rgba(12,11,15,.92)}
+.ms-tabs{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid rgba(255,255,255,.07)}
+.ms-tabs button{padding:12px 6px;background:none;border:0;border-bottom:2px solid transparent;color:#a9a39a;font-size:12px;letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.ms-tabs button[aria-selected=true]{color:#fff;border-bottom-color:var(--ms-accent)}
+.ms-side-body{flex:1;overflow:auto;padding:14px 16px}
+.ms-editor h4{margin:14px 0 8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ms-accent)}
+.ms-editor h4:first-child{margin-top:0}
+.ms-grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ms-stepper{display:flex;flex-direction:column;gap:4px;font-size:11px;color:#a9a39a}
+.ms-stepper>div{display:flex;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:9px;overflow:hidden;background:#0d0c10}
+.ms-stepper button{width:28px;height:32px;border:0;background:rgba(255,255,255,.04);color:#ece8e1;cursor:pointer;font-size:15px;flex:none}
+.ms-stepper button:hover{color:var(--ms-accent)}
+.ms-stepper input{flex:1;min-width:0;width:100%;background:none;border:0;color:#fff;text-align:center;font:inherit;font-size:13px;font-variant-numeric:tabular-nums;-moz-appearance:textfield}
+.ms-stepper input::-webkit-inner-spin-button{display:none}
+.ms-stepper em{font-style:normal;font-size:10px;padding:0 6px;opacity:.6}
+.ms-chips{display:flex;flex-wrap:wrap;gap:6px}
+.ms-chips button{font-size:12px;padding:6px 10px;border-radius:8px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03);color:#ddd7ce;cursor:pointer}
+.ms-chips button.is-on{border-color:var(--ms-accent);color:#fff;background:color-mix(in srgb,var(--ms-accent) 14%,transparent)}
+.ms-obj{margin-top:12px;padding:12px;border:1px solid rgba(255,255,255,.08);border-radius:12px;background:rgba(255,255,255,.02)}
+.ms-obj-name{margin:0 0 10px;font-weight:600}.ms-obj-name small{font-weight:400;opacity:.6;margin-left:6px}
+.ms-actions{display:flex;gap:8px;margin-top:14px}
+.ms-actions button,.ms-exports button,.ms-banner button{padding:9px 14px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#ece8e1;cursor:pointer;font-size:13px}
+.ms-primary{background:var(--ms-accent)!important;border-color:var(--ms-accent)!important;color:#111!important;font-weight:700}
+.ms-actions button:disabled,.ms-exports button:disabled{opacity:.5;cursor:wait}
+.ms-status{margin:10px 0 0;font-size:12px;opacity:.85}.ms-status.is-err{color:#ff9a8a}.ms-status.is-ok{color:#9fe3b0}
+.ms-hint{font-size:12px;opacity:.65;line-height:1.5}
+.ms-exports{display:flex;flex-direction:column;gap:8px}
+.ms-request{margin:0 16px 14px;font-size:12px;opacity:.8}.ms-request summary{cursor:pointer;color:var(--ms-accent)}
+
+.ms-foot{border-top:1px solid rgba(255,255,255,.07);padding:12px 16px;background:rgba(10,9,12,.95)}
+.ms-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ms-card{padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
+.ms-card span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#a9a39a}
+.ms-card strong{display:block;font-size:20px;margin-top:3px;color:#fff;font-variant-numeric:tabular-nums}
+.ms-card small{display:block;font-size:11px;color:var(--ms-accent);margin-top:2px}
+.ms-warnings{margin-top:8px;font-size:12px;opacity:.8}.ms-warnings summary{cursor:pointer}.ms-warnings p{margin:4px 0}
+
+/* Materiales compactos dentro del panel lateral */
+.mm-panel.is-compact{margin:0;padding:0;border:0;background:none;box-shadow:none}
+.mm-panel.is-compact .mm-head h2{font-size:15px}
+.mm-panel.is-compact .mm-stats{grid-template-columns:1fr 1fr}
+.mm-panel.is-compact .mm-stats strong{font-size:20px}
+.mm-panel.is-compact .mm-row{grid-template-columns:1fr auto;gap:4px 10px}
+.mm-panel.is-compact .mm-row-head{display:none}
+.mm-panel.is-compact .mm-row>span:nth-child(3){grid-column:1/-1;font-size:12px;opacity:.75}
+.mm-panel.is-compact .mm-row>span:nth-child(4){grid-column:1/-1}
+
+@media (max-width:1100px){.ms-body{grid-template-columns:1fr}.ms-side{border-left:0;border-top:1px solid rgba(255,255,255,.07);max-height:46vh}}

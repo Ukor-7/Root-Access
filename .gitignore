@@ -1,27 +1,93 @@
 # Python
 .venv/
 venv/
+env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
-# Environment variables
+# Environment variables (solo se publica .env.example con valores vacíos)
 .env
 .env.*
+*.env
 !.env.example
+
+# Credenciales y certificados
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials*.json
+service-account*.json
+client_secret*.json
+secrets.*
+*.secret
 
 # IDE
 .vscode/
 .idea/
 
-# Database
-*.db
-*.sqlite3
+# Configuraciones personales de herramientas de IA
+.claude/
+.codex/
+CLAUDE.local.md
+AGENTS.local.md
 
-# Node.js
+# Bases de datos locales
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+database/*
+!database/.gitkeep
+
+# Node.js / Vite
 node_modules/
 dist/
+.vite/
+*.tsbuildinfo
+
+# Logs, cachés y temporales
+.moonroot/
+*.log
+logs/
+.cache/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+
+# Datos y fotografías de usuarios / almacenamiento local
+/backend/data/
+uploads/
+storage/
+agricultural_uploads/
+
+# Archivos geográficos privados
+*.tif
+*.tiff
+*.geotiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.kmz
+
+# Respaldos locales
+*-respaldos/
+backups/
+*.backup
 
 # System
 .DS_Store
 Thumbs.db
+desktop.ini

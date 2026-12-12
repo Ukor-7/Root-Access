@@ -1,0 +1,501 @@
+/*
+ * Moon Scene Engine · estilos
+ * Todo está acotado bajo .msv-root para no interferir con el diseño existente de Moon Root.
+ * Para adaptar la paleta, redefine las variables en un selector propio, por ejemplo:
+ *   .mi-panel .msv-root { --msv-accent: #ff3b3b; }
+ * La tipografía se hereda del contenedor (font-family: inherit).
+ */
+
+.msv-root {
+  --msv-bg: #0b0e17;
+  --msv-scene-bg: #0b0e17;          /* fondo del lienzo 3D (se lee al montar) */
+  --msv-panel: rgba(12, 15, 26, 0.82);
+  --msv-panel-border: rgba(255, 255, 255, 0.1);
+  --msv-text: #e9e6df;
+  --msv-muted: #9a9aa6;
+  --msv-accent: #f2a541;             /* ámbar lunar */
+  --msv-accent-soft: rgba(242, 165, 65, 0.22);
+  --msv-line: rgba(20, 20, 24, 0.75);
+  --msv-radius: 10px;
+
+  position: relative;
+  width: 100%;
+  min-height: 260px;
+  overflow: hidden;
+  border-radius: var(--msv-radius);
+  background: var(--msv-bg);
+  color: var(--msv-text);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.35;
+  isolation: isolate;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.msv-root *,
+.msv-root *::before,
+.msv-root *::after {
+  box-sizing: inherit;
+}
+
+/* ---------- lienzo 3D ---------- */
+.msv-canvas-host {
+  position: absolute;
+  inset: 0;
+}
+
+.msv-canvas-host canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  cursor: grab;
+  touch-action: none;
+}
+
+.msv-canvas-host canvas:active {
+  cursor: grabbing;
+}
+
+/* ---------- barra de herramientas ---------- */
+.msv-toolbar {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  background: var(--msv-panel);
+  border: 1px solid var(--msv-panel-border);
+  border-radius: var(--msv-radius);
+  backdrop-filter: blur(8px);
+}
+
+.msv-btn {
+  appearance: none;
+  min-width: 32px;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--msv-panel-border);
+  border-radius: 7px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--msv-text);
+  font: inherit;
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.msv-btn:hover:not(:disabled) {
+  border-color: var(--msv-accent);
+  color: var(--msv-accent);
+}
+
+.msv-btn.is-active {
+  background: var(--msv-accent-soft);
+  border-color: var(--msv-accent);
+  color: var(--msv-accent);
+}
+
+.msv-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.msv-btn:focus-visible,
+.msv-link:focus-visible {
+  outline: 2px solid var(--msv-accent);
+  outline-offset: 2px;
+}
+
+/* ---------- ficha de información ---------- */
+.msv-info {
+  position: absolute;
+  right: 12px;
+  bottom: 30px;
+  z-index: 2;
+  width: min(260px, calc(100% - 24px));
+  padding: 12px 14px;
+  background: var(--msv-panel);
+  border: 1px solid var(--msv-panel-border);
+  border-left: 3px solid var(--msv-accent);
+  border-radius: var(--msv-radius);
+  backdrop-filter: blur(8px);
+}
+
+.msv-info--compact {
+  top: 12px;
+  bottom: auto;
+}
+
+.msv-info__type {
+  color: var(--msv-accent);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
+.msv-info__name {
+  margin: 2px 0 8px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.msv-info--compact .msv-info__name {
+  margin-bottom: 4px;
+}
+
+.msv-info__meta {
+  color: var(--msv-muted);
+  font-size: 12px;
+}
+
+.msv-info__grid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 3px 12px;
+  margin: 0 0 8px;
+  font-size: 12px;
+}
+
+.msv-info__grid dt {
+  color: var(--msv-muted);
+}
+
+.msv-info__grid dd {
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.msv-info__hint {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+
+.msv-info__hint span {
+  color: var(--msv-muted);
+  font-size: 11px;
+}
+
+.msv-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--msv-accent);
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.msv-message {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  color: var(--msv-muted);
+  text-align: center;
+}
+
+.msv-disclaimer {
+  position: absolute;
+  left: 12px;
+  bottom: 8px;
+  z-index: 1;
+  color: var(--msv-muted);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+/* ---------- plano 2D ---------- */
+.msv-plan {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  touch-action: none;
+}
+
+.msv-plan:active {
+  cursor: grabbing;
+}
+
+.msv-plan__terrain {
+  opacity: 0.55;
+}
+
+.msv-plan__grid {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.1);
+  stroke-width: 1;
+}
+
+.msv-plan__boundary {
+  fill: none;
+  stroke: var(--msv-accent);
+  stroke-width: 2;
+}
+
+.msv-plan__dim line,
+.msv-plan__seldim line {
+  stroke: var(--msv-muted);
+  stroke-width: 1;
+}
+
+.msv-plan__dim text,
+.msv-plan__seldim text {
+  fill: var(--msv-muted);
+  font-family: inherit;
+}
+
+.msv-plan__seldim line {
+  stroke: var(--msv-accent);
+}
+
+.msv-plan__seldim text {
+  fill: var(--msv-accent);
+}
+
+.msv-plan__dim,
+.msv-plan__seldim,
+.msv-plan__label {
+  pointer-events: none;
+}
+
+.msv-plan__obj {
+  cursor: pointer;
+  outline: none;
+}
+
+.msv-plan__body {
+  stroke: var(--msv-line);
+  stroke-width: 1.2;
+}
+
+.msv-plan__body--glass {
+  fill-opacity: 0.55;
+}
+
+.msv-plan__body--soft {
+  opacity: 0.7;
+}
+
+.msv-plan__outline {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 2;
+  transition: stroke 0.15s;
+}
+
+.msv-plan__obj:hover .msv-plan__outline,
+.msv-plan__obj:focus-visible .msv-plan__outline {
+  stroke: rgba(242, 165, 65, 0.6);
+  stroke: color-mix(in srgb, var(--msv-accent) 60%, transparent);
+}
+
+.msv-plan__obj.is-selected .msv-plan__outline {
+  stroke: var(--msv-accent);
+  stroke-width: 3;
+}
+
+.msv-plan__line {
+  fill: none;
+  stroke: var(--msv-line);
+  stroke-width: 1;
+}
+
+.msv-plan__line line {
+  stroke: var(--msv-line);
+  stroke-width: 1;
+}
+
+.msv-plan__line--dash {
+  stroke-dasharray: 4 3;
+}
+
+.msv-plan__door {
+  stroke: var(--msv-accent);
+  stroke-width: 3;
+}
+
+.msv-plan__hatch {
+  stroke: rgba(255, 255, 255, 0.28);
+  stroke-width: 1;
+}
+
+.msv-plan__water {
+  stroke: rgba(255, 255, 255, 0.4);
+  stroke-width: 1;
+}
+
+.msv-plan__wave {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.55);
+  stroke-width: 1;
+}
+
+.msv-plan__hedge {
+  fill: none;
+  stroke: #2f5e2c;
+  stroke-width: 4;
+}
+
+.msv-plan__tree {
+  fill: #3f7d3a;
+  fill-opacity: 0.85;
+  stroke: #24482a;
+  stroke-width: 1;
+}
+
+.msv-plan__trunk {
+  fill: #2a2016;
+}
+
+.msv-plan__joint {
+  stroke: rgba(0, 0, 0, 0.25);
+  stroke-width: 1;
+}
+
+.msv-plan__furrow {
+  stroke: #62ad3c;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.msv-plan__rib {
+  stroke: rgba(80, 100, 110, 0.6);
+  stroke-width: 1;
+}
+
+.msv-plan__fence {
+  stroke-width: 2.5;
+  stroke-dasharray: 6 2;
+}
+
+.msv-plan__label {
+  fill: var(--msv-text);
+  font-family: inherit;
+  font-weight: 600;
+  paint-order: stroke;
+  stroke: rgba(8, 10, 18, 0.85);
+  stroke-width: 3px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.msv-plan__label.is-selected {
+  fill: var(--msv-accent);
+}
+
+/* ---------- norte, escala y leyenda ---------- */
+.msv-north {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--msv-accent);
+  font-size: 14px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.msv-north span {
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.msv-viewer--2d .msv-info--compact {
+  right: 44px;
+}
+
+.msv-scale {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--msv-muted);
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.msv-scale__bar {
+  height: 6px;
+  border: 1px solid var(--msv-text);
+  border-top: 0;
+}
+
+.msv-legend {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px 10px;
+  max-width: 60%;
+  margin: 0;
+  padding: 6px 10px;
+  list-style: none;
+  background: var(--msv-panel);
+  border: 1px solid var(--msv-panel-border);
+  border-radius: var(--msv-radius);
+  font-size: 11px;
+  pointer-events: none;
+}
+
+.msv-legend li {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.msv-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* ---------- utilidades de composición (opcionales) ---------- */
+.msv-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 12px;
+}
+
+@media (max-width: 560px) {
+  .msv-root { font-size: 12px; }
+  .msv-legend { display: none; }
+  .msv-info { width: calc(100% - 24px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .msv-btn,
+  .msv-plan__outline { transition: none; }
+}
+
+/* Elementos existentes del terreno (Moon Vision): contorno discontinuo */
+.msv-plan__existing { stroke: #f1ede4; stroke-width: 1.2px; stroke-dasharray: 4 3; }
+
+/* Alternativa 2D cuando WebGL no está disponible (solo ante fallo real) */
+.msv-fallback { position: absolute; inset: 0; display: flex; flex-direction: column; }
+.msv-fallback-note { margin: 0; padding: 8px 12px; font-size: 12px; color: #f3c97a; background: rgba(0,0,0,.5); }

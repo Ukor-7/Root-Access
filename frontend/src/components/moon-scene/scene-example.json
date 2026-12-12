@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "terrain": {
+    "name": "Rancho Moon Root (demo)",
+    "width": 60,
+    "depth": 40,
+    "units": "m",
+    "groundColor": "#6e7b4e"
+  },
+  "objects": [
+    {
+      "id": "casa-principal",
+      "type": "house",
+      "name": "Casa principal",
+      "position": { "x": 22, "y": 20 },
+      "size": { "width": 12, "depth": 9 },
+      "height": 6,
+      "levels": 2,
+      "rotation": 0,
+      "color": "#ece2cf",
+      "props": { "roof": "gable", "roofColor": "#8c3d2e" }
+    },
+    {
+      "id": "cochera",
+      "type": "garage",
+      "name": "Cochera doble",
+      "position": { "x": 33.5, "y": 21 },
+      "size": { "width": 7, "depth": 6 },
+      "height": 2.8,
+      "rotation": 0,
+      "props": { "doors": 2 }
+    },
+    {
+      "id": "piscina",
+      "type": "pool",
+      "name": "Piscina",
+      "position": { "x": 22, "y": 8 },
+      "size": { "width": 9, "depth": 4.5 },
+      "height": 1.6,
+      "rotation": 0
+    },
+    {
+      "id": "jardin-oeste",
+      "type": "garden",
+      "name": "Jardín",
+      "position": { "x": 8, "y": 10 },
+      "size": { "width": 12, "depth": 16 },
+      "height": 6,
+      "rotation": 0,
+      "props": { "trees": 7, "hedge": true }
+    },
+    {
+      "id": "edificio-bodega",
+      "type": "building",
+      "name": "Bodega y oficinas",
+      "position": { "x": 8, "y": 31 },
+      "size": { "width": 12, "depth": 10 },
+      "levels": 3,
+      "rotation": 0,
+      "color": "#5d7f99"
+    },
+    {
+      "id": "camino-acceso",
+      "type": "path",
+      "name": "Camino de acceso",
+      "position": { "x": 30, "y": 34 },
+      "size": { "width": 3, "depth": 12 },
+      "height": 0.05,
+      "rotation": 0
+    },
+    {
+      "id": "camino-casa",
+      "type": "path",
+      "name": "Andador",
+      "position": { "x": 24, "y": 27 },
+      "size": { "width": 9, "depth": 2 },
+      "height": 0.05,
+      "rotation": 0
+    },
+    {
+      "id": "camino-cochera",
+      "type": "path",
+      "name": "Entrada cochera",
+      "position": { "x": 33.5, "y": 26 },
+      "size": { "width": 4, "depth": 4 },
+      "height": 0.05,
+      "rotation": 0
+    },
+    {
+      "id": "milpa",
+      "type": "crop",
+      "name": "Milpa",
+      "position": { "x": 48, "y": 10 },
+      "size": { "width": 20, "depth": 14 },
+      "height": 1.8,
+      "rotation": 0,
+      "props": { "cropType": "maiz", "direction": "x", "rowSpacing": 1.0, "plantSpacing": 0.6 }
+    },
+    {
+      "id": "huerto",
+      "type": "crop",
+      "name": "Huerto",
+      "position": { "x": 19, "y": 35 },
+      "size": { "width": 8, "depth": 6 },
+      "height": 0.4,
+      "rotation": 10,
+      "props": { "cropType": "hortaliza", "direction": "y", "rowSpacing": 0.8 }
+    },
+    {
+      "id": "invernadero",
+      "type": "greenhouse",
+      "name": "Invernadero",
+      "position": { "x": 43, "y": 28 },
+      "size": { "width": 6, "depth": 14 },
+      "height": 3.6,
+      "rotation": 90,
+      "props": { "style": "arched" }
+    },
+    {
+      "id": "corral",
+      "type": "corral",
+      "name": "Corral",
+      "position": { "x": 54, "y": 33.5 },
+      "size": { "width": 8, "depth": 9 },
+      "height": 1.5,
+      "rotation": 0,
+      "props": { "gate": "west", "gateWidth": 2.5, "postSpacing": 2.2, "shelter": true }
+    }
+  ]
+}
