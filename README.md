@@ -243,7 +243,16 @@ Con Codex activo, las rutas de IA y visión rechazan clientes que no sean localh
   ><img width="1551" height="852" alt="image" src="https://github.com/user-attachments/assets/fef46ed0-c41f-4464-a443-dc12021b2aa1" />
 
 - **Urbanización (Rocu Root):**
-  > Lotifica un terreno de 100 x 80 metros en lotes de 10 x 20 metros con una calle central de 8 metros de ancho.
+  > Confirmo la propuesta urbanística de Moon Valley Smart City.
+Corrige el espesor del pavimento a 0.20 metros. Los 3 metros corresponden exclusivamente a la altura entre niveles de los edificios.
+Apruebo la distribución conceptual de las edificaciones, áreas recreativas, jardines, avenida y caminos peatonales.
+Deja pendientes las especificaciones estructurales que requieren estudios especializados.
+Procede directamente a generar la escena consolidada en 2D y 3D, sin solicitar más aclaraciones. Prioriza la distribución simétrica, la diferenciación visual de los edificios según su altura y función, las áreas verdes y las vialidades.
+Incluye los materiales preliminares, indicadores de superficie y entregables disponibles.
+  > 
+<img width="1576" height="857" alt="image" src="https://github.com/user-attachments/assets/f8b21f97-90e6-4db0-ac0b-e735d7f7c833" />
+
+
 
 Si falta una medida, Moon Root lo pregunta mediante el formulario de aclaraciones en lugar de inventarla.
 
