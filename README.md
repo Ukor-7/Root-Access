@@ -236,8 +236,12 @@ Con Codex activo, las rutas de IA y visión rechazan clientes que no sean localh
 
 - **Arquitectura (Pat Root):**
   > En un terreno de 20 x 30 metros quiero una casa de 10 x 8 metros de dos niveles, una cochera de 6 x 5 metros y un jardín de 6 x 6 metros.
+  > <img width="1555" height="857" alt="image" src="https://github.com/user-attachments/assets/186612d2-e4c4-4ef0-9478-2a5a1cbdba63" />
+
 - **Agricultura (Yuta Root):**
   > Quiero una parcela de hortalizas de 10 x 4 metros con riego por goteo y un cercado de madera de 1.5 metros de altura con postes cada 2.5 metros.
+  ><img width="1551" height="852" alt="image" src="https://github.com/user-attachments/assets/fef46ed0-c41f-4464-a443-dc12021b2aa1" />
+
 - **Urbanización (Rocu Root):**
   > Lotifica un terreno de 100 x 80 metros en lotes de 10 x 20 metros con una calle central de 8 metros de ancho.
 
