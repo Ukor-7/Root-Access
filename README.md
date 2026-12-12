@@ -83,9 +83,17 @@ Diseñar y desarrollar soluciones tecnológicas que respondan a problemas reales
 | Agente | Rol |
 |---|---|
 | **Ques Root** | Coordinador: clasifica la solicitud, detecta datos faltantes y planifica qué herramientas usar. |
+<img width="1902" height="897" alt="image" src="https://github.com/user-attachments/assets/31195850-0666-4ac9-be9e-1be2c68b41ac" />
+
 | **Pat Root** | Arquitectura: vivienda, cochera, construcciones y su distribución en el terreno. |
+<img width="1910" height="895" alt="image" src="https://github.com/user-attachments/assets/fa181a13-e95a-4133-8d17-e458da0f2e9d" />
+
 | **Rocu Root** | Urbanización: lotificación, vialidades y servicios por lote. |
+<img width="1917" height="912" alt="image" src="https://github.com/user-attachments/assets/78ad2263-b2e6-4389-bcc2-5db3faef8b27" />
+
+
 | **Yuta Root** | Agricultura: parcelas, invernaderos, riego y cercados. |
+<img width="1907" height="907" alt="image" src="https://github.com/user-attachments/assets/37567ba3-1347-42ec-a757-d76026b68e8a" />
 
 1. La portada **Event Horizon** envía la solicitud (y la foto, si existe) a la aplicación React mediante `postMessage`.
 2. Ques Root hace **una sola** consulta al modelo de IA, que devuelve un plan validado: especialista responsable, herramientas y parámetros.
