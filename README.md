@@ -1,6 +1,9 @@
 
 
 
+
+
+
 <!-- =============================== -->
 <!--          ROOT ACCESS             -->
 <!-- =============================== -->
@@ -8,7 +11,7 @@
 <!-- BANNER -->
 <p align="center">
   <img
-    src="https://github.com/user-attachments/assets/916598f0-fe07-4765-86fd-09e44322435c"
+    src="https://github.com/user-attachments/assets/d68aea8a-3336-49ae-a00c-f2dbc673a1e6"
     alt="ROOT ACCESS Banner"
     width="100%"
     height="240px"
