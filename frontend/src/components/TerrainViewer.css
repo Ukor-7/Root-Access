@@ -1,0 +1,42 @@
+
+.terrain-viewer {
+  width: 100%;
+  margin-top: 24px;
+  overflow: hidden;
+  border: 1px solid #344653;
+  border-radius: 12px;
+  background: #101820;
+  color: #ffffff;
+}
+
+.terrain-viewer-header,
+.terrain-viewer-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #aabac7;
+}
+
+.terrain-viewer-header {
+  border-bottom: 1px solid #344653;
+}
+
+.terrain-viewer-footer {
+  border-top: 1px solid #344653;
+  letter-spacing: normal;
+}
+
+.terrain-canvas {
+  width: 100%;
+  height: 420px;
+  overflow: hidden;
+}
+
+.terrain-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
