@@ -9,11 +9,8 @@
 
 <!-- BANNER -->
 <p align="center">
- <video
-    src="https://github.com/user-attachments/assets/d68aea8a-3336-49ae-a00c-f2dbc673a1e6"
-    width="100%"
-    alt="Moon Root Animated Banner"
-  />
+<video autoplay loop muted playsinline width="100%">
+  <source src="https://github.com/user-attachments/assets/d68aea8a-3336-49ae-a00c-f2dbc673a1e6" type="video/mp4" />
 </p>
 
 <br/>
