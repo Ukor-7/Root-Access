@@ -9,7 +9,7 @@
 
 <!-- BANNER -->
 <p align="center">
- <img
+ <video
     src="https://github.com/user-attachments/assets/d68aea8a-3336-49ae-a00c-f2dbc673a1e6"
     width="100%"
     alt="Moon Root Animated Banner"
